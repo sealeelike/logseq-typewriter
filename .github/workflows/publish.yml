@@ -1,0 +1,32 @@
+name: Release Theme
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+env:
+  PLUGIN_NAME: logseq-typewriter
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package theme zip
+        run: |
+          mkdir -p "${PLUGIN_NAME}"
+          cp -r README.md LICENSE package.json icon.png *.css fonts "${PLUGIN_NAME}/"
+          zip -r "${PLUGIN_NAME}-${GITHUB_REF_NAME}.zip" "${PLUGIN_NAME}"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ env.PLUGIN_NAME }}-${{ github.ref_name }}.zip
+            package.json
