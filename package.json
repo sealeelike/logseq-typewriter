@@ -1,0 +1,20 @@
+{
+  "name": "logseq-typewriter",
+  "version": "1.0.0",
+  "description": "Light-only Logseq theme ported from Obsidian Typewriter.",
+  "author": "sealeelike",
+  "license": "GPL-3.0",
+  "repository": "https://github.com/sealeelike/logseq-typewriter",
+  "logseq": {
+    "id": "logseq-typewriter",
+    "title": "Typewriter Theme",
+    "themes": [
+      {
+        "name": "Typewriter Light",
+        "mode": "light",
+        "url": "./light.css",
+        "description": "Warm paper light theme ported from Obsidian Typewriter"
+      }
+    ]
+  }
+}

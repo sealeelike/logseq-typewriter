@@ -1,0 +1,139 @@
+@import url("./base.css");
+
+/* ---------- Typewriter Light (Warm Paper) ---------- */
+:root,
+html[data-theme="light"],
+html[data-theme="light"][data-color],
+html[data-theme="light"][data-color]:root,
+.white-theme,
+.light-theme {
+  /* Logseq 0.10+ Radix / LX neutral scale (warm paper) */
+  --lx-gray-01: hsl(44, 79%, 94%);
+  --lx-gray-02: hsl(44, 58%, 90%);
+  --lx-gray-03: hsl(42, 42%, 86%);
+  --lx-gray-04: hsl(42, 34%, 82%);
+  --lx-gray-05: hsl(42, 28%, 78%);
+  --lx-gray-06: hsl(42, 22%, 74%);
+  --lx-gray-07: hsl(40, 16%, 68%);
+  --lx-gray-08: hsl(40, 12%, 58%);
+  --lx-gray-09: hsl(0, 0%, 48%);
+  --lx-gray-10: hsl(0, 0%, 38%);
+  --lx-gray-11: hsl(0, 0%, 28%);
+  --lx-gray-12: hsl(0, 0%, 15%);
+
+  /* Nested .color-level cards (right sidebar headers, embeds, linked refs) */
+  --color-level-1: var(--lx-gray-02);
+  --color-level-2: var(--lx-gray-03);
+  --color-level-3: var(--lx-gray-04);
+  --color-level-4: var(--lx-gray-05);
+  --color-level-5: var(--lx-gray-06);
+  --color-level-6: var(--lx-gray-07);
+
+  /* Fallback --rx-gray-* scale for components referencing Radix vars directly */
+  --rx-gray-01: var(--lx-gray-01);
+  --rx-gray-02: var(--lx-gray-02);
+  --rx-gray-03: var(--lx-gray-03);
+  --rx-gray-04: var(--lx-gray-04);
+  --rx-gray-05: var(--lx-gray-05);
+  --rx-gray-06: var(--lx-gray-06);
+  --rx-gray-07: var(--lx-gray-07);
+  --rx-gray-08: var(--lx-gray-08);
+  --rx-gray-09: var(--lx-gray-09);
+  --rx-gray-10: var(--lx-gray-10);
+  --rx-gray-11: var(--lx-gray-11);
+  --rx-gray-12: var(--lx-gray-12);
+
+  /* Logseq 0.10+ LX accent scale (Typewriter green) */
+  --lx-accent-01: hsl(129, 38%, 95%);
+  --lx-accent-02: hsl(129, 36%, 91%);
+  --lx-accent-03: hsl(129, 34%, 86%);
+  --lx-accent-04: hsl(129, 33%, 80%);
+  --lx-accent-05: hsl(129, 32%, 72%);
+  --lx-accent-06: hsl(129, 32%, 64%);
+  --lx-accent-07: hsl(129, 32%, 55%);
+  --lx-accent-08: hsl(129, 32%, 47%);
+  --lx-accent-09: hsl(129, 32%, 42%);
+  --lx-accent-10: hsl(129, 32%, 36%);
+  --lx-accent-11: hsl(129, 32%, 32%);
+  --lx-accent-12: hsl(129, 32%, 22%);
+
+  /* Tailwind / shadcn UI tokens (modals, popovers, inputs) */
+  --background: 44 79% 94%;
+  --foreground: 0 0% 15%;
+  --card: 44 58% 90%;
+  --card-foreground: 0 0% 15%;
+  --popover: 44 68% 92%;
+  --popover-foreground: 0 0% 15%;
+  --primary: 129 32% 42%;
+  --primary-foreground: 44 79% 96%;
+  --secondary: 42 34% 84%;
+  --secondary-foreground: 0 0% 15%;
+  --muted: 44 50% 89%;
+  --muted-foreground: 0 0% 35%;
+  --accent: 129 32% 42%;
+  --accent-foreground: 44 79% 96%;
+  --border: 42 22% 80%;
+  --input: 42 22% 80%;
+  --ring: 129 32% 47%;
+
+  /* Legacy Logseq --ls-* variables */
+  --ls-primary-background-color: hsl(44, 79%, 94%);
+  --ls-secondary-background-color: hsl(42, 34%, 84%);
+  --ls-tertiary-background-color: hsl(44, 55%, 89%);
+  --ls-quaternary-background-color: hsl(44, 45%, 83%);
+
+  --ls-primary-text-color: hsl(0, 0%, 15%);
+  --ls-secondary-text-color: hsl(0, 0%, 35%);
+  --ls-title-text-color: hsl(0, 0%, 15%);
+
+  --ls-link-text-color: hsl(129, 31.9%, 38%);
+  --ls-link-text-hover-color: hsl(129, 31.9%, 30%);
+  --ls-link-ref-text-color: hsl(129, 31.9%, 38%);
+  --ls-link-ref-text-hover-color: hsl(129, 31.9%, 30%);
+  --ls-tag-text-color: hsl(129, 31.9%, 38%);
+  --ls-tag-text-hover-color: hsl(129, 31.9%, 30%);
+  --ls-tag-text-opacity: 1;
+  --ls-tag-text-hover-opacity: 1;
+
+  --ls-border-color: hsl(42, 22%, 82%);
+  --ls-secondary-border-color: hsl(42, 20%, 76%);
+  --ls-tertiary-border-color: hsl(42, 18%, 70%);
+
+  --ls-selection-background-color: rgba(204, 230, 255, 0.99);
+  --ls-selection-text-color: hsl(0, 0%, 15%);
+
+  --ls-scrollbar-background-color: rgba(0, 0, 0, 0.05);
+  --ls-scrollbar-foreground-color: rgba(0, 0, 0, 0.14);
+  --ls-scrollbar-thumb-hover-color: rgba(0, 0, 0, 0.26);
+
+  --ls-page-inline-code-bg-color: #eee8d5;
+  --ls-page-inline-code-color: #6c99bb;
+  --ls-page-blockquote-bg-color: hsl(44, 60%, 90%);
+  --ls-page-blockquote-border-color: hsl(129, 31.9%, 46.7%);
+  --ls-page-blockquote-color: hsl(0, 0%, 30%);
+  --ls-page-mark-bg-color: hsla(53, 100%, 50%, 0.5);
+  --ls-page-mark-color: inherit;
+  --ls-page-properties-background-color: hsl(44, 50%, 90%);
+  --ls-block-properties-background-color: hsl(44, 50%, 90%);
+
+  --ls-block-bullet-color: hsl(0, 0%, 58%);
+  --ls-block-bullet-border-color: hsl(42, 22%, 82%);
+  --ls-block-bullet-active-color: hsl(129, 31.9%, 46.7%);
+  --ls-guideline-color: hsl(42, 22%, 82%);
+  --ls-block-highlight-color: hsl(129, 32%, 90%);
+  --ls-block-ref-link-text-color: hsl(129, 31.9%, 38%);
+  --ls-a-chosen-bg: hsl(129, 32%, 88%);
+
+  --ls-active-primary-color: hsl(129, 31.9%, 46.7%);
+  --ls-active-secondary-color: hsl(129, 31.9%, 55%);
+  --ls-focus-ring-color: hsl(129, 31.9%, 46.7%);
+  --ls-icon-color: hsl(0, 0%, 35%);
+  --ls-header-button-background: hsl(0, 0%, 15%);
+  --ls-search-icon-color: hsl(0, 0%, 35%);
+  --ls-search-icon-hover-color: hsl(0, 0%, 15%);
+  --ls-left-sidebar-text-color: hsl(0, 0%, 25%);
+  --ls-menu-hover-color: hsl(42, 34%, 80%);
+  --ls-table-tr-even-background-color: hsl(44, 60%, 91%);
+  --ls-button-background-hsl: 129 32% 42%;
+  --ls-button-background: hsl(var(--ls-button-background-hsl));
+}

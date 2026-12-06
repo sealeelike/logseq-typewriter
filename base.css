@@ -1,0 +1,145 @@
+/* ============================================================
+   Typewriter for Logseq — Shared Base & Typography
+   Ported from crashmoney/obsidian-typewriter v2.3.4 (GPL-3.0)
+   ============================================================ */
+
+@font-face {
+  font-family: "iA Writer Mono V";
+  src: url("./fonts/iAWriterMonoV-normal-normal.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("./fonts/iAWriterQuattroS-normal-normal.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("./fonts/iAWriterQuattroS-bold-normal.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("./fonts/iAWriterQuattroS-normal-italic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("./fonts/iAWriterQuattroS-bold-italic.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./fonts/JetBrainsMono-normal-normal.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Layout & Typography ---------- */
+:root {
+  --ls-font-family: "iA Writer Quattro S", Inter, "Noto Sans CJK SC", sans-serif;
+  --ls-page-text-size: 1rem;
+  --ls-page-title-size: 2.25rem;
+  --ls-main-content-max-width: 760px;
+}
+
+body {
+  font-family: var(--ls-font-family);
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+b, strong, .bold {
+  font-weight: 620;
+}
+
+.page-title,
+.ls-page-title,
+h1, h2, h3, h4, h5, h6 {
+  font-family: "iA Writer Quattro S", Inter, "Noto Sans CJK SC", sans-serif;
+}
+
+.page-title,
+.ls-page-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 1.8em;  font-weight: 600; }
+h2 { font-size: 1.55em; font-weight: 600; }
+h3 { font-size: 1.35em; font-weight: 550; }
+h4 { font-size: 1.15em; font-weight: 550; }
+h5 { font-size: 1em;    font-weight: 550; }
+h6 { font-size: 0.95em; font-weight: 550; }
+
+/* Editor & block body: iA Writer Mono, matching Typewriter's writing feel */
+.block-content,
+.block-content-inner,
+.editor-inner,
+.block-content-wrapper textarea {
+  font-family: "iA Writer Mono V", "JetBrains Mono", "Noto Sans Mono CJK SC", monospace;
+}
+
+/* Code blocks & inline code: JetBrains Mono */
+code, pre, kbd, samp,
+.CodeMirror, .cm-editor, .extensions__code {
+  font-family: "JetBrains Mono", "iA Writer Mono V", "Noto Sans Mono CJK SC", monospace;
+}
+
+/* ---------- Focused Writing ---------- */
+.block-content:focus-within {
+  background: var(--ls-secondary-background-color);
+  border-radius: 8px;
+}
+
+.ls-block.selected > .block-content-wrapper,
+.ls-block.selected .block-content {
+  background: var(--ls-selection-background-color);
+  border-radius: 8px;
+}
+
+/* Seamless blockquote */
+blockquote {
+  border-left: 3px solid var(--ls-page-blockquote-border-color);
+  background: var(--ls-page-blockquote-bg-color);
+  color: var(--ls-page-blockquote-color);
+  border-radius: 6px;
+  padding: 0.5em 1em;
+}
+
+/* Clean tags */
+a.tag {
+  background: transparent;
+}
+
+/* Subtle scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ls-scrollbar-foreground-color);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ls-scrollbar-thumb-hover-color);
+}
