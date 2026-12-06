@@ -1,7 +1,7 @@
 {
   "name": "logseq-typewriter",
   "version": "1.0.0",
-  "description": "Minimal warm-paper light theme for Logseq, ported from Obsidian Typewriter.",
+  "description": "Minimal warm-paper light & dark theme for Logseq, ported from Obsidian Typewriter.",
   "author": "sealeelike",
   "license": "GPL-3.0",
   "repository": "https://github.com/sealeelike/logseq-typewriter",
@@ -14,6 +14,12 @@
         "mode": "light",
         "url": "./light.css",
         "description": "Warm paper light theme ported from Obsidian Typewriter"
+      },
+      {
+        "name": "Typewriter Dark",
+        "mode": "dark",
+        "url": "./dark.css",
+        "description": "Warm charcoal dark theme ported from Obsidian Typewriter"
       }
     ]
   }

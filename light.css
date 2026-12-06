@@ -1,7 +1,6 @@
 @import url("./base.css");
 
 /* ---------- Typewriter Light (Warm Paper) ---------- */
-:root,
 html[data-theme="light"],
 html[data-theme="light"][data-color],
 html[data-theme="light"][data-color]:root,

@@ -1,15 +1,13 @@
 # Logseq Typewriter
 
-A warm paper **light-only** theme for [Logseq](https://logseq.com/), ported from [crashmoney/obsidian-typewriter](https://github.com/crashmoney/obsidian-typewriter).
+A minimal warm-paper **light & dark** theme for [Logseq](https://logseq.com/), ported from [crashmoney/obsidian-typewriter](https://github.com/crashmoney/obsidian-typewriter).
 
 ![Logseq Typewriter Screenshot](./screenshot.png)
 
 ## Install
 
 1. Clone or download this repository into `~/.logseq/plugins/logseq-typewriter/`.
-2. Restart Logseq and select **Typewriter Light** in **Settings → Themes**.
-
-> Only **Light mode** is supported.
+2. Restart Logseq and select **Typewriter Light** or **Typewriter Dark** in **Settings → Themes**.
 
 ## License
 
