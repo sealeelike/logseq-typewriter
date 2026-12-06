@@ -2,7 +2,13 @@
 
 A minimal warm-paper **light & dark** theme for [Logseq](https://logseq.com/), ported from [crashmoney/obsidian-typewriter](https://github.com/crashmoney/obsidian-typewriter).
 
-![Logseq Typewriter Screenshot](./screenshot.png)
+### Light
+
+![Logseq Typewriter Light](./screenshot.png)
+
+### Dark
+
+![Logseq Typewriter Dark](./screenshot-dark.png)
 
 ## Install
 
