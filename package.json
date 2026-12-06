@@ -8,6 +8,7 @@
   "logseq": {
     "id": "logseq-typewriter",
     "title": "Typewriter Theme",
+    "icon": "./icon.png",
     "themes": [
       {
         "name": "Typewriter Light",
